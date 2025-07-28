@@ -229,3 +229,52 @@ These are just for convenience, but you may just want to use your own if you int
 ### Step 2:
 Navigate to the Actions screen and click on "Complete Community Setup"
 <img height="800" alt="image" src="https://github.com/user-attachments/assets/f44660bb-8c38-4570-8347-60c93e595059" />
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/c1e449bb-8227-45ec-9059-03f8748c62da" />
+
+Once you click on it, you will see the "Add Required Members" macro. If you have a fresh community, it will have you execute 12 transactions; one for each of the 12 members that need to be added to reach the minimum required community size. **Note: you have to add yourself as well, even if you deployed the contract and specified your address as the secretary address**
+
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/b8623955-4bf6-442a-811e-43e843108f52" />
+
+You will enter the addresses in the "Member Wallet Address" field, then click "Estimate Gas", and after you have the estimation, click "Execute" at the bottom. Then, it will bring you to the next transaction. This will take a few minutes to complete. 
+
+### Step 3:
+<img width="430" height="756" alt="image" src="https://github.com/user-attachments/assets/380f3bf6-9042-4fd1-9fe9-7897112e4e9d" />
+
+After you have added all 12 members, you will get to see the Auto Reorganization macro in action. It will appear automatically after you completed the prior 12 transactions. Click "Continue" once you reach this screen.
+
+<img width="429" height="393" alt="image" src="https://github.com/user-attachments/assets/3a17d050-ea69-4ba6-93d1-641de70b3c11" />
+
+It will first have you create subgroups so that you have enough groups to contain all of the members. If you started fresh, you will send 3 of these transactions.
+
+<img width="428" height="737" alt="image" src="https://github.com/user-attachments/assets/16a021ee-0b3c-4b0d-b7e7-525069a83b19" />
+
+After that, you will assign each member to a subgroup; the beauty of this macro is that it fills out the information for you if its available. So you'll see that all you have to do is click "Estimate Gas" and "Execute" until all of the transactions are sent. No need to fill out the forms manually!
+
+### Step 4:
+<img width="417" height="468" alt="image" src="https://github.com/user-attachments/assets/798a64e5-d859-43aa-92a7-70c4b2ed4ce0" />
+<img width="421" height="667" alt="image" src="https://github.com/user-attachments/assets/e6346dc5-e3be-43b3-87af-e0bdb9acb7db" />
+
+
+After all of the members have been added and you sorted them into subgroups, you can then define the secretary successor list.
+
+### Step 5:
+<img width="453" height="512" alt="image" src="https://github.com/user-attachments/assets/82c5a731-0f2b-431b-8835-4ffe05b62d3f" />
+
+The last step it will have you do is just to enter the total coverage amount. In this screen, you just enter the amount of ERC20 token you want for the entire community to be covered. This will be divided among all community members in their premium payments each month.
+
+## Summary
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/1f068b15-6a43-43c1-84cf-2921d5a663b5" />
+
+At the end, your community will look something like this shown above. You're in period 0 because you haven't left the initial period yet. Before you do that, if you have set up a real community, all of your members should send the "Join Community" and "Approve Subgroup Assignment" transactions.
+
+<img width="422" height="479" alt="image" src="https://github.com/user-attachments/assets/f5a2e21c-22ba-49f1-b9c9-677eda501754" />
+<img width="417" height="624" alt="image" src="https://github.com/user-attachments/assets/f674736d-9c82-4646-84dc-a4e7fc1fab1f" />
+
+When you do join the community and pay your initial deposit, when you pay a premium, or when you otherwise send a transaction that involves the transfer of ERC20 tokens, you will have a button that says "Calculate ERC20 amount" which you can press.
+
+This button will calculate the ERC20 amount that needs to be approved for spending on the TandaPay contract.
+- *note*: this is a fragile system; the contract developer didn't leave a way to query these values directly, so this system works by approving 0 spending, simulating the contract call (which will fail since 0 is approved), catching the error, parsing the error, and extracting the value from that. So, there is a backup method if it fails, in the UI element seen below which is in "Network Settings". That form is already filled out with your contract address as the spender, and you can manually approve an amount, or click "MAX" to just approve spending by the contract in general, allowing you to bypass the "Calculate ERC20 cost" option in the transactions shown above. *if you run "Calculate ERC20 amount" again, your approved amount will be reset back to 0*
+<img width="448" height="629" alt="image" src="https://github.com/user-attachments/assets/14224c6b-9ec1-4e03-9125-3461c30a40a0" />
+
+- *note*: If you are trying to estimate the ERC20 amount for a transaction that otherwise cannot be sent for some other reason (e.g., trying to join the community when already a member, trying to pay a premium outside the premiums payment window) then it will fail and give you a generic error message
+
