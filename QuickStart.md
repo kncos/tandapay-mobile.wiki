@@ -45,7 +45,7 @@ To get the application set up, the first place you want to go is to the Wallet
 
 When you first open the wallet menu, you will be presented with a Wallet Setup screen. Here, you'll want to click "Set up wallet".
 
-### Wallet Setup Screen
+### Wallet Setup
 <img height="800" alt="image" src="https://github.com/user-attachments/assets/731c5ad8-f3d2-4758-a1d0-cda191925b3f" />
 
 You can either create a new wallet or import an existing wallet here.
@@ -67,3 +67,62 @@ When the operation completes, you will see a recovery phrase and be given the op
 <img height="800" alt="image" src="https://github.com/user-attachments/assets/3e4ffc12-6e55-4002-bb1b-d10f2c46b92f" />
 
 After you have generated and saved the mnemonic, you will be presented with a challenge to solve. If you fail this challenge, go back and see the mnemonic again, then try again. Otherwise, after you complete it, the "Verify & Continue" button will light up and you will be able to continue to the next screen. This challenge is to ensure that you saved your mnemonic.
+
+### Wallet Overview
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/31ae8b05-8f0e-43d8-bb22-82492d8e6f3c" />
+
+Once you have set up your wallet, you will be able to view your balance, send/receive funds, open your account on the block explorer, or view your transactions if you have an Alchemy API key.
+
+If you're just getting started, the next step is to configure an API key. Press "Configure API Key" in the transactions section to get started.
+
+## Wallet Settings / Alchemy API Configuration
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/8166ffaa-290d-4e63-bc4e-7dd5f04d64cb" />
+
+Upon clicking "Configure API key", you will be brought to the Wallet Settings. Here you can configure the API key or reveal your mnemonic again, which is encrypted and protected with biometrics
+- Note: you can also access this any time from "Main Menu" > "TandaPay Settings" > "Wallet Settings"
+
+### Getting an Alchemy API Key
+Configuring an Alchemy API key is *optional but recommended*. Getting an alchemy api key is free, and it allows you to see your transaction history as well as get higher rate limits. If you don't configure one, the application will still work, but the feature set will be more limited and you may run into occasional issues with rate limits depending on your activities and what RPC url you're using.
+
+To get an Alchemy API Key, visit: https://www.alchemy.com/
+
+Here, you need to create a free account and sign in. After you have done that, go to: https://dashboard.alchemy.com/apps
+
+**Step 1: click "Create New App"**
+<img width="1282" height="677" alt="image" src="https://github.com/user-attachments/assets/35513c58-bb7d-4d4e-8de7-29bd20c1dde1" />
+
+First, you'll want to just click "Create New App"
+
+**Step 2: name/description**
+<img width="1256" height="690" alt="image" src="https://github.com/user-attachments/assets/d56ec262-d5a2-46a5-b9f7-4a0f67ea7767" />
+
+Next, you will want to enter a name and description for your app. This can be anything, but ideally you just name it something you can remember and add a description mentioning that you use it with Open Tribunals Mobile. Leaving the use case as "DeFI" should be fine.
+
+**Step 3: Choose Chains**
+<img width="1256" height="692" alt="image" src="https://github.com/user-attachments/assets/9d9fe8f2-1ac4-4c06-8745-208753f36f53" />
+
+Next, you will have to enable chains. The recommendation is just to enable all EVM chains, that will work with pretty much any chain you might configure within the application. 
+
+**Step 4: Activate Services**
+<img width="1258" height="713" alt="image" src="https://github.com/user-attachments/assets/b2a3747d-d0b3-4fef-8e28-fb703855b6bc" />
+
+Here, you will want to just select every service. That will ensure that the application works. At a minimum, the Transfers API definitely has to be selected as well as the primary four recommended services shown in the screenshot above, but activating them all will just ensure functionality.
+
+**Step 5: Copy API Key**
+<img width="1260" height="686" alt="image" src="https://github.com/user-attachments/assets/cb8890a1-9522-4469-b934-0ce9d3ef784d" />
+
+Here, you will finally be on your new alchemy application you created, and you will be presented with an API key. Copy that API key and enter it into open tribunals mobile.
+
+<img width="1261" height="581" alt="image" src="https://github.com/user-attachments/assets/f90a2b5d-f0eb-4f94-8007-95febc264260" />
+
+If you need to access this API key again, you can always revisit: https://dashboard.alchemy.com/apps . On that screen, you will see that the app we just created is visible; by clicking on it, we can see the API key again, change settings with it, and copy it.
+
+**Step 6: Enter API Key into Open Tribunals Mobile**
+<img width="513" height="1130" alt="image" src="https://github.com/user-attachments/assets/4dec1584-31e2-4e6a-8f23-f74f81e80a0a" />
+
+At this point, just paste your API key into the Alchemy API Key field, and click "Save API Key"
+
+**Step 7: Final Confirmation**
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/3686016a-3db5-452b-b329-bdf89ddeaa08" />
+
+After you have successfully configured your API key, your wallet should now either say "No Transactions Found" (expected if it is a fresh wallet) or it should show your transaction history.
