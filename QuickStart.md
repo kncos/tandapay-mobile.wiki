@@ -178,3 +178,15 @@ After the gas estimation is done, it will give you an approximation for how much
 - *Note*: Deploying the contract can take some time, depending on your network connection and on-chain conditions.
 - *Note*: If your balance is too low, deployment might fail even if your balance is above the estimated cost due to fluctuating gas prices. Try to have some margin of error where you have significantly more testnet ether than what it costs to deploy.
 
+<img width="457" height="496" alt="image" src="https://github.com/user-attachments/assets/157a17d4-f148-4e96-a276-e973a0a8c806" />
+
+After you have deployed the contract or entered an existing contract address, the contract address field will be populated with the new deployment. At this point, you have a community address configured, meaning that the info screen and the actions screen are now functional.
+
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/5f6d9786-c112-4edd-aba8-e68b08b4dc25" />
+
+You'll see the contract deployment transaction in your wallet if you deployed the contract.
+
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/6f2cb538-1672-4d92-8e53-f572e36e8367" />
+
+Navigating to "Main Menu" > "TandaPay Info", you will see this screen. This contains all of the on-chain information about your Open Tribunal community. Even though you deployed the contract, you aren't a member automatically, you will have to add yourself as a member. But you are saved as the secretary, so you will be able to interact with the contract and alter its state by adding new members, dividing them into subgroups, and so on...
+
