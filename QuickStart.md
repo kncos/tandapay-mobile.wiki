@@ -267,14 +267,3 @@ The last step it will have you do is just to enter the total coverage amount. In
 
 At the end, your community will look something like this shown above. You're in period 0 because you haven't left the initial period yet. Before you do that, if you have set up a real community, all of your members should send the "Join Community" and "Approve Subgroup Assignment" transactions.
 
-<img width="422" height="479" alt="image" src="https://github.com/user-attachments/assets/f5a2e21c-22ba-49f1-b9c9-677eda501754" />
-<img width="417" height="624" alt="image" src="https://github.com/user-attachments/assets/f674736d-9c82-4646-84dc-a4e7fc1fab1f" />
-
-When you do join the community and pay your initial deposit, when you pay a premium, or when you otherwise send a transaction that involves the transfer of ERC20 tokens, you will have a button that says "Calculate ERC20 amount" which you can press.
-
-This button will calculate the ERC20 amount that needs to be approved for spending on the TandaPay contract.
-- *note*: this is a fragile system; the contract developer didn't leave a way to query these values directly, so this system works by approving 0 spending, simulating the contract call (which will fail since 0 is approved), catching the error, parsing the error, and extracting the value from that. So, there is a backup method if it fails, in the UI element seen below which is in "Network Settings". That form is already filled out with your contract address as the spender, and you can manually approve an amount, or click "MAX" to just approve spending by the contract in general, allowing you to bypass the "Calculate ERC20 cost" option in the transactions shown above. *if you run "Calculate ERC20 amount" again, your approved amount will be reset back to 0*
-<img width="448" height="629" alt="image" src="https://github.com/user-attachments/assets/14224c6b-9ec1-4e03-9125-3461c30a40a0" />
-
-- *note*: If you are trying to estimate the ERC20 amount for a transaction that otherwise cannot be sent for some other reason (e.g., trying to join the community when already a member, trying to pay a premium outside the premiums payment window) then it will fail and give you a generic error message
-
