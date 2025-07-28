@@ -46,7 +46,7 @@ To get the application set up, the first place you want to go is to the Wallet
 When you first open the wallet menu, you will be presented with a Wallet Setup screen. Here, you'll want to click "Set up wallet".
 
 ### Wallet Setup Screen
-<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/731c5ad8-f3d2-4758-a1d0-cda191925b3f" />
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/731c5ad8-f3d2-4758-a1d0-cda191925b3f" />
 
 You can either create a new wallet or import an existing wallet here.
 - If you create a new wallet, a new mnemonic will be securely generated and stored on your device. Be sure to save this mnemonic
