@@ -1,3 +1,12 @@
+# Making a communication channel
+Creating a communication channel is easy and can be done in a few steps. A compatible version of zulip is located at https://github.com/joshuad31/tandapay-server if you're interested in self hosting, but any major zulip server version after zulip server 8 will be fine.
+
+Otherwise, to get a server up and running, Zulip offers plans that allow for a simple managed solution with an up to date server; no technical configuration required.
+
+Simply visit: https://zulip.com/plans/
+
+And from here, you can create a free server instance for small communities, or upgrade to a higher zulip cloud tier or a self hosted solution if your community grows and your needs expand.
+
 # Joining a communication channel
 ## Welcome Page
 <img height="800" alt="image" src="https://github.com/user-attachments/assets/203454de-4086-44a7-bd0c-592d0703715f" />
