@@ -134,3 +134,47 @@ At this point, just paste your API key into the Alchemy API Key field, and click
 
 After you have successfully configured your API key, your wallet should now either say "No Transactions Found" (expected if it is a fresh wallet) or it should show your transaction history.
 
+# Testing on Sepolia TestNet
+To actually test out the application without using real funds, you can use the Sepolia Test Network. This is a pre-configured network option within the Network Settings which you can select. It is recommended that you have an alchemy API key to use this.
+
+## Configure Network
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/578da165-603a-4762-89be-f7cefed298e5" />
+
+First, you'll want to go to "main menu" > "settings" > "network settings" and switch your network to "Sepolia". 
+
+## Getting tokens
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/e1c2f422-abf2-4404-82ab-4e80819c4438" />
+
+To get tokens, you'll need to get your wallet address to enter into the faucets first. Go to "wallet" > "receive" to reveal your address, and copy it to your clipboard.
+
+To get Sepolia Ether, you will want to go to: https://cloud.google.com/application/web3/faucet/ethereum/sepolia
+<img width="888" height="418" alt="image" src="https://github.com/user-attachments/assets/8d425d2a-b32c-4128-a80c-c1160ba8506b" />
+
+To get an ERC20 token for testing purposes, you'll want to go to: https://faucet.circle.com/
+<img width="703" height="526" alt="image" src="https://github.com/user-attachments/assets/40cebf13-1e4e-4b9d-ac56-4325bbcd1fb8" />
+
+Once you have entered your address and received tokens, your wallet should look something like this:
+
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/a2e6a21d-c3fe-486d-96e4-68405ad7bba0" />
+
+Once you have reached this point, you are ready to start sending transactions or deploy the smart contract.
+
+## Deploy the TandaPay Contract
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/3d25bed3-282b-4986-ba1c-bc92c7ffcd77" />
+
+The functionality for deploying a smart contract is in the "Network Settings" menu. In here, you will be able to either:
+1. Enter an existing contract address if you're joining a new community
+2. Deploy the contract if you're setting up a new community
+
+For testing purposes, we'll assume you're setting up a new community. If you're just using this guide to get started with an existing community, instead you will want to just enter the contract address and press "Save"
+
+<img width="434" height="810" alt="image" src="https://github.com/user-attachments/assets/6ed6db03-dcbb-4e19-a886-8a7899fd0516" />
+
+Upon clicking "Deploy Contract", you will see the screen above. Here, you'll select an ERC20 token and enter your own address as the secretary address. The secretary is the Ethereum account that has permission to manage the protocol contract. Once you have filled out the form, press the "Estimate Cost" button to estimate the gas costs.
+
+<img width="419" height="378" alt="image" src="https://github.com/user-attachments/assets/43ca73f8-52c3-481b-9b8c-16b4cd1e107c" />
+
+After the gas estimation is done, it will give you an approximation for how much the gas will cost, and you can then press "Deploy Contract" to deploy the contract.
+- *Note*: Deploying the contract can take some time, depending on your network connection and on-chain conditions.
+- *Note*: If your balance is too low, deployment might fail even if your balance is above the estimated cost due to fluctuating gas prices. Try to have some margin of error where you have significantly more testnet ether than what it costs to deploy.
+
