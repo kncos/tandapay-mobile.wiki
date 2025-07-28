@@ -190,3 +190,42 @@ You'll see the contract deployment transaction in your wallet if you deployed th
 
 Navigating to "Main Menu" > "TandaPay Info", you will see this screen. This contains all of the on-chain information about your Open Tribunal community. Even though you deployed the contract, you aren't a member automatically, you will have to add yourself as a member. But you are saved as the secretary, so you will be able to interact with the contract and alter its state by adding new members, dividing them into subgroups, and so on...
 
+## Sending Transactions to the Contract
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/2db08ef9-9db0-4d9a-9adc-c8b1846db890" />
+
+The "TandaPay Actions" screen has several features:
+- A "Complete Setup" helper, which is a sequence of macros, which themselves are a sequence of transactions. This helper is intelligent, and it reads data about your community and determines what transactions you should run to get things up and running.
+- Individual Macros, which are macros that can help you with common tasks:
+  - Add Required Members will check how many members you have and allow you to add members until you get to the minimum threshold (12).
+  - Auto Reorganization will look at the status of all of the members and subgroups in your community, and run an algorithm to sort them all into valid subgroups between size 4 and 7, and it will give you the transactions required to do so
+  - Define Expected Successor List will allow you to define a secretary successor list based on the size of your community
+  - Initiate Default State will analyze the community to determine whether or not it's ready to go into the default state. You'll have to set a coverage requirement here.
+- Suggested Actions, this will appear sometimes if there are suggested actions. It's a helper that queries information about the TandaPay community to determine what transactions you might want to send. It basically just serves as a filter
+- Member Actions, these are raw transactions that can be sent to the protocol contract by any member. You can use these to override the macros and get more fine-grained control over the contract
+- Secretary Actions, these are raw transactions that can be sent to the protocol contract by the secretary.
+
+## Changing State 
+If you would like to see the state of the TandaPay community change, here are the steps you should follow
+
+### Step 1:
+Gather at least 12 valid Ethereum addresses that you can use to populate your community with mock members. To just see the state of the contract change, you don't have to actually send transactions as them, but if you were setting up a real community, they would perform several actions themselves to properly join it. Some sample addresses you may use are:
+```
+(0) 0xA726263b90717e431EE068230bA5623469a5D5D9
+(1) 0xBa2b5379CA0cF0ee8318E373Be29077261AF77e6
+(2) 0x69c49CeF2a8511708d6B69Ff5e52fD01648C96Ba
+(3) 0xb05B547b0D91fe2207B045748D8202D56E28494B
+(4) 0x513Aed15F72c96E2F7aB2B51870BAF0E2779E29e
+(5) 0x0038Dbb66ADfde33be12809fb461B99202530623
+(6) 0x780706AF2Da223D2315ECD13b65D779D6Cd76040
+(7) 0x07508Ce88229BE676B0df99F45B36B76582De2dC
+(8) 0xB42F33417FEB6542C2766885647905043986a3Ab
+(9) 0xe97e0a7848D95571B0d05065ca3Cc33999Baa2DC
+(10) 0x1a9CC6e470D322F510edaBbbAD59EA6B80Ec87D5
+(11) 0x1f2067cD4841F1ED475ff67E6BE4188C1Bb6aEfb
+```
+
+These are just for convenience, but you may just want to use your own if you intend to switch what wallet mnemonic you have loaded so you can see the community from the perspective of each individual user.
+
+### Step 2:
+Navigate to the Actions screen and click on "Complete Community Setup"
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/f44660bb-8c38-4570-8347-60c93e595059" />
