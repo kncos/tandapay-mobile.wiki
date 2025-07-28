@@ -1,5 +1,5 @@
 # Welcome Page
-<img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/203454de-4086-44a7-bd0c-592d0703715f" />
+<img alt="image" src="https://github.com/user-attachments/assets/203454de-4086-44a7-bd0c-592d0703715f" />
 Upon first opening the app, you will be greeted with the above page. Here, you can enter a server URL which will be used for communication. Open Tribunals mobile is based on Zulip, so it uses Zulip server and is totally compatible.
 
 A version of Zulip Server which is known to be compatible is at https://github.com/joshuad31/tandapay-server, but this application should work with any instance of Zulip server 8 or higher.
