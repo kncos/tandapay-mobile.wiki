@@ -26,6 +26,14 @@ When the operation completes, you will see a recovery phrase and be given the op
 
 After you have generated and saved the mnemonic, you will be presented with a challenge to solve. If you fail this challenge, go back and see the mnemonic again, then try again. Otherwise, after you complete it, the "Verify & Continue" button will light up and you will be able to continue to the next screen. This challenge is to ensure that you saved your mnemonic.
 
+**Alternatively,if you want to import a wallet:**
+
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/f6d164cd-34b1-4802-8a37-e76e9d07b9bb" />
+
+In here, you can import a wallet; you can use a 12 word recovery phrase, which is what this app generates, but technically pasting any valid mnemonic will work.
+
+*Note:* you may have to wait a few seconds after pasting in a mnemonic for the app to validate it and for the "import wallet" button to light up
+
 ## Wallet Overview
 <img height="800" alt="image" src="https://github.com/user-attachments/assets/31ae8b05-8f0e-43d8-bb22-82492d8e6f3c" />
 
