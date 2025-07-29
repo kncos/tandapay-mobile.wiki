@@ -101,3 +101,30 @@ At this point, just paste your API key into the Alchemy API Key field, and click
 <img height="800" alt="image" src="https://github.com/user-attachments/assets/3686016a-3db5-452b-b329-bdf89ddeaa08" />
 
 After you have successfully configured your API key, your wallet should now either say "No Transactions Found" (expected if it is a fresh wallet) or it should show your transaction history.
+
+---
+
+# Transactions
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/a51b8535-293e-4b25-9652-a76f01c1853e" />
+
+Once you have configured an alchemy API key and you do have transactions, your recent transactions will show up in the transaction feed.
+
+<img width="427" height="763" alt="image" src="https://github.com/user-attachments/assets/ca5a3e4f-3f3b-4451-9950-95de0898bbfd" />
+
+Tapping on a transaction will also load more details about it. You can see the hash, block number, transaction type, net value changes, whether any contract function was invoked, and so on. You can scroll down on this screen to reveal more.
+
+# Send/Receive
+
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/8fa2eeae-2eef-4249-b711-878eec8509c6" />
+<img height="800" alt="image" src="https://github.com/user-attachments/assets/f1f9621a-7474-4f0a-be55-38abc46b5eda" />
+
+The wallet send/receive screens are shown above. For the send screen, you may scan a QR code or enter an address, type the amount, estimate gas, and then you can send funds. For the receive screen, it reveals your address to you, as well as a QR code that others may scan. You can share your address as well.
+
+# Balance, Token Picking, and Refresh Button
+<img width="460" height="249" alt="image" src="https://github.com/user-attachments/assets/42b8ba9c-b054-4015-940a-02f30f05a5bc" />
+
+At the top, in the wallet balance card, you can see your current balance, select a token (both the native token for the chain you have configured, or an ERC20 token) to see your balance in that token (send screen is also based on your selected token), and you can also refresh the page to reload the balance as well as the transaction history.
+
+# Block Explorer
+
+Finally, you can open the block explorer using the "Open Block Explorer" button, and also you can see a specific transaction on the explorer by pressing the "View in explorer" button on the transaction
