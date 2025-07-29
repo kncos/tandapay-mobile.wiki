@@ -1,9 +1,9 @@
-## The Wallet
+# The Wallet
 <img height="800" alt="image" src="https://github.com/user-attachments/assets/349c8eb5-9486-438f-a7f4-6ae5368b1f18" />
 
 When you first open the wallet menu, you will be presented with a Wallet Setup screen. Here, you'll want to click "Set up wallet".
 
-### Wallet Setup
+## Wallet Setup
 <img height="800" alt="image" src="https://github.com/user-attachments/assets/731c5ad8-f3d2-4758-a1d0-cda191925b3f" />
 
 You can either create a new wallet or import an existing wallet here.
@@ -26,20 +26,22 @@ When the operation completes, you will see a recovery phrase and be given the op
 
 After you have generated and saved the mnemonic, you will be presented with a challenge to solve. If you fail this challenge, go back and see the mnemonic again, then try again. Otherwise, after you complete it, the "Verify & Continue" button will light up and you will be able to continue to the next screen. This challenge is to ensure that you saved your mnemonic.
 
-### Wallet Overview
+## Wallet Overview
 <img height="800" alt="image" src="https://github.com/user-attachments/assets/31ae8b05-8f0e-43d8-bb22-82492d8e6f3c" />
 
 Once you have set up your wallet, you will be able to view your balance, send/receive funds, open your account on the block explorer, or view your transactions if you have an Alchemy API key.
 
 If you're just getting started, the next step is to configure an API key. Press "Configure API Key" in the transactions section to get started.
 
-## Wallet Settings / Alchemy API Configuration
+# Wallet Settings / Alchemy API Configuration
 <img height="800" alt="image" src="https://github.com/user-attachments/assets/8166ffaa-290d-4e63-bc4e-7dd5f04d64cb" />
 
 Upon clicking "Configure API key", you will be brought to the Wallet Settings. Here you can configure the API key or reveal your mnemonic again, which is encrypted and protected with biometrics
 - Note: you can also access this any time from "Main Menu" > "TandaPay Settings" > "Wallet Settings"
 
-### Getting an Alchemy API Key
+Additionally, you can reveal your mnemonic again in here
+
+## Getting an Alchemy API Key
 Configuring an Alchemy API key is *optional but recommended*. Getting an alchemy api key is free, and it allows you to see your transaction history as well as get higher rate limits. If you don't configure one, the application will still work, but the feature set will be more limited and you may run into occasional issues with rate limits depending on your activities and what RPC url you're using.
 
 To get an Alchemy API Key, visit: https://www.alchemy.com/
