@@ -39,4 +39,3 @@ Features of Open Tribunals Mobile include:
   - [x] Defining secretary successors workflow
   - [x] intelligent default state initialization macro
   - [x] exiting the initialization state workflow (chained macro)
-- [x] a refined user onboarding experience using the existing server infrastructure, but with modifications to make sign-up go more smoothly within Open Tribunal Mobile's application
